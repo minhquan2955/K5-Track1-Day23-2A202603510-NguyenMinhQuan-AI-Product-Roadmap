@@ -1,24 +1,22 @@
-# 5 · Slide lộ trình cho lãnh đạo (ở nhà)
-
-> Điền theo [Nhiệm vụ 5](../docs/08-nhiem-vu-5-va-nop-bai.md). Năm ô theo đúng thứ tự, **mỗi ô tối đa 60 chữ**. Ý trên cùng là tóm tắt của các ý bên dưới: người nghe chỉ kịp nghe câu đầu vẫn biết phải quyết định gì.
+# 5 · Slide lộ trình cho lãnh đạo
 
 ## A · Năm ô của slide
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Đề nghị thử Mimir với nhóm trưởng và nhóm phó, đạt ≥ 95% lượt xác minh đúng người nhận và hạn bàn giao trong 2 phút, rồi quyết định ở ngày 90 có bật tự ghi cho ca rõ hay không. |
+| 2. Ba việc chính | Bây giờ làm bảng có trích nguồn và bộ đề 200 lượt. Tiếp theo thử hàng chờ và tự ghi ca rõ sau khi qua cổng. Sau này xem xét kết nối chỉ đọc nếu nhập nguồn còn mất nhiều thời gian. |
+| 3. Cần gì | Hai người phụ trách sản phẩm và kiểm thử, tổng 30 giờ gồm 8 giờ đối chiếu chuyên môn, 300.000 đồng chi trực tiếp và nguồn giả lập hoặc đã được phép sử dụng. |
+| 4. Rủi ro lớn nhất | AI điền hạn sai khi biên bản và chat mâu thuẫn. Ngày 60, thử 30 lượt và kiểm xem ≥ 95% lượt xác minh đúng trong 2 phút. |
+| 5. Khi nào xem lại | Ngày 30 kiểm quyền và tiến độ bộ đề. Ngày 60 kiểm chất lượng. Ngày 90 quyết định có bật tự ghi. Có mô hình mới thì chạy lại 200 ca hồi quy và cổng tương ứng. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: [Slide lộ trình Mimir](slide-lanh-dao.png)
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Ngày 60 giao bảng thử có trích nguồn và bộ đề 200 lượt. Ngày 90 quyết định có bật Mức 1 sau khi đủ cổng. Kết nối nhập liệu chỉ xem lại khi công nhập nguồn chiếm ≥ 30% thời gian chuẩn bị và kiểm soát được quyền. |
+| Nếu sai thì sao? | Ngày 30 báo nếu kiểm quyền chưa đạt. Ngày 60 dừng mở rộng nếu thiếu 30 lượt hoặc dưới 95% xác minh đúng trong 2 phút. Tắt tự ghi ngay nếu có 1 lỗi nghiêm trọng. Trần lỗ ước tính 2.100.000 đồng, gồm 30 giờ công và 300.000 đồng chi trực tiếp. |
